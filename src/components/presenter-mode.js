@@ -1,4 +1,4 @@
-import themeCss from '../styles/theme.css?type=raw';
+import themeCss from '../styles/theme.css?type=text';
 
 const template = document.createElement('template');
 

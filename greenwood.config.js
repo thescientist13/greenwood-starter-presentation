@@ -1,5 +1,5 @@
 import { greenwoodThemeStarterPresentation } from './index.js';
-import { greenwoodPluginImportRaw } from '@greenwood/plugin-import-raw';
+import { greenwoodPluginImportText } from '@greenwood/plugin-import-text';
 import { greenwoodPluginMarkdown } from '@greenwood/plugin-markdown';
 
 const packageJson = (await import(new URL("./package.json", import.meta.url), { with: { type: "json" } })).default;
@@ -31,7 +31,7 @@ class MyThemePackDevelopmentResource {
 export default {  
   plugins: [
     greenwoodPluginMarkdown(),
-    greenwoodPluginImportRaw(),
+    greenwoodPluginImportText(),
     greenwoodThemeStarterPresentation({
       __isDevelopment: true
     }),
