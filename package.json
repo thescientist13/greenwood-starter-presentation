@@ -41,17 +41,17 @@
     "@greenwood/cli": "~0.35.0-alpha.6"
   },
   "dependencies": {
-    "@greenwood/plugin-markdown": "~0.35.0-alpha.6",
-    "@greenwood/plugin-import-text": "~0.35.0-alpha.6"
+    "@greenwood/plugin-import-text": "~0.35.0-alpha.6",
+    "@greenwood/plugin-markdown": "~0.35.0-alpha.6"
   },
   "devDependencies": {
     "@double-great/stylelint-a11y": "^3.0.2",
     "@eslint/js": "^9.11.1",
     "@greenwood/cli": "~0.35.0-alpha.6",
+    "@greenwood/plugin-import-text": "~0.35.0-alpha.6",
     "eslint": "^9.11.1",
     "rimraf": "^6.0.0",
     "stylelint": "^16.10.0",
-    "stylelint-config-recommended": "^14.0.1",
-    "@greenwood/plugin-import-text": "~0.35.0-alpha.6"
+    "stylelint-config-recommended": "^14.0.1"
   }
 }
